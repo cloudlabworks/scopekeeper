@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Scopekeeper — work, agreed.</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="/" class="brand">scopekeeper<span> / WORK, AGREED.</span></a
+      ><span class="tag">CLW / DEMO</span>
+    </header>
+    <div class="mode" id="mode">Loading local workspace…</div>
+    <main>
+      <section class="intro">
+        <p class="eyebrow">FROM REQUEST TO RECEIPT</p>
+        <h1>What changed<br />in the quote?</h1>
+        <p>
+          Revise a repair quote and try both approvals. See how a new price
+          changes what the customer owes.
+        </p>
+      </section>
+      <section class="layout">
+        <aside>
+          <h2>01 / The request</h2>
+          <form id="intake-form">
+            <label for="intake">What needs doing?</label
+            ><textarea
+              id="intake"
+              rows="7"
+              required
+              minlength="10"
+              maxlength="8000"
+            >
+Repair my oak dining chair. The rear joint is loose. Please keep the original finish; I need it ready next Friday.</textarea
+            ><button>Create work order <span>↗</span></button>
+          </form>
+          <h2 class="jobs-heading">Your workbench</h2>
+          <div id="jobs"></div>
+        </aside>
+        <article id="work">
+          <div class="empty">
+            Your first work order starts here.<br /><small
+              >Use the sample request or write your own.</small
+            >
+          </div>
+        </article>
+      </section>
+      <p id="notice" role="status" aria-live="polite"></p>
+    </main>
+    <footer>
+      Local prototype · one operator plays maker and customer · no production
+      payments
+    </footer>
+    <script src="/app.js"></script>
+  </body>
+</html>
